@@ -1,7 +1,7 @@
 {
     "name": "brookinsconsulting/xrowcoupon",
-    "description": "eZ Publish Legacy extension which provides the an extension based web shop coupon feature set for store customers. Great for smart developers!",
-    "type": "ezpublish-legacy-extension",
+    "description": "eZ Publish Legacy extension which provides the an extension based web shop coupon feature set for store customers. Great for smart developers! Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "keywords": [ "eZ Publish", "eZ Publish Legacy", "eZ Publish Platform", "store", "shop", "extension", "usa", "coupon", "code", "discount", "free shipping" ],
     "homepage": "https://github.com/brookinsconsulting/xrowcoupon",
     "license": "GPL-2.0+",
@@ -26,6 +26,7 @@
         "ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "xrowcoupon"
     }
 }
